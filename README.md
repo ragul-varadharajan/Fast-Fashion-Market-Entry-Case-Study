@@ -107,29 +107,5 @@ This balances:
 
 The core principle is to **learn before making large fixed investments**.
 
-## 📊 Case Performance
-**Score: 85/100 — Eighty Club**
-
-| Category | Score |
-|---|---:|
-| Structure | 20/25 |
-| Quantitative Skills | 15/20 |
-| Synthesis & Communication | 18/20 |
-| Business Judgment | 12/15 |
-| Creativity | 10/10 |
-| Professional Tone | 10/10 |
-
-### Evaluator Feedback
-Strengths:
-- Clear structure and tailored framework
-- Strong phased recommendation
-- Good business judgment and creativity
-- Confident, professional communication
-
-Improvement areas:
-- Add more specific assumptions/data points to strengthen financial calculations
-- Assess risks more explicitly in each phase
-- Explore how positioning affects customer perception across channels in greater depth
-
 ## 📄 Full Case Study
-See [`case-study/Fast_Fashion_India_Market_Entry.pdf`](case-study/Fast_Fashion_India_Market_Entry.pdf) for the polished case-study document and evaluation screenshots.
+See [`case-study/Fast_Fashion_India_Market_Entry.pdf`](case-study/Fast_Fashion_India_Market_Entry.pdf) for the polished case-study document.
